@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="綠碧農場 Green and Bee，以自然為本，以蜜蜂為伴。認識品牌故事、農場生態與純淨蜂產品。">
+  <title>綠碧農場 Green and Bee｜以自然為本，以蜜蜂為伴</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="navbar">
+      <button class="menu-toggle icon-button" id="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="開啟選單"><i></i><i></i></button>
+      <nav class="nav-left" id="nav" aria-label="主要導覽">
+        <a href="#story">品牌故事</a><a href="#farm">蜂場紀錄</a><a href="#products">蜂產品</a><a href="#education">蜂蜜知識</a><a href="#contact">聯絡合作</a>
+      </nav>
+      <a class="brand" href="#home" aria-label="綠碧農場首頁"><img src="assets/logo.png" alt="綠碧農場 Green and Bee"></a>
+      <div class="nav-actions"><button class="cart-button" id="cart-button" aria-label="開啟購物車"><span class="bag-icon" aria-hidden="true"></span><span class="cart-label">購物車</span><span class="cart-count" id="cart-count">0</span></button></div>
+    </div>
+  </header>
+  <main id="main">
+    <div id="home-view">
+      <section id="home" class="hero">
+        <div class="hero-inner">
+          <div class="hero-orbit hero-orbit-left"><img src="assets/hero-comb.webp" alt="金黃色七格蜂巢特寫"></div>
+          <div class="hero-orbit hero-orbit-right"><img src="assets/hero-bee.webp" alt="自然蜜蜂俯視特寫"></div>
+          <div class="hero-content">
+            <p class="eyebrow">GREEN AND BEE</p>
+            <h1><span>以自然為本</span><span>以蜜蜂為伴</span></h1>
+            <p class="hero-sub">一份來自自然的初心，讓純淨成為生活的日常。</p>
+            <div class="hero-actions"><a class="btn" href="#products">探索蜂產品</a><a class="underlink" href="#story">認識綠碧農場</a></div>
+          </div>
+        </div>
+        <div class="hero-caption"><span>友善土地・自然共生</span><span>自有蜂場・自產自銷</span></div>
+      </section>
+      <div class="ticker" aria-label="讓蜜蜂安心採蜜，讓土地自然呼吸">
+        <div class="ticker-track" aria-hidden="true">
+          <span>自然好蜜　・　友善土地　・　生態共生　・　純淨天然　・　</span><span>自然好蜜　・　友善土地　・　生態共生　・　純淨天然　・　</span>
+        </div>
+      </div>
+
+      <section id="story" class="section story-section">
+        <div class="story-layout">
+          <div class="story-visual reveal">
+            <img class="story-main" src="assets/beekeeper.jpg" alt="養蜂人於林間蜂箱旁工作" loading="lazy">
+            <img class="story-inset" src="assets/farm-team.jpg" alt="養蜂團隊合影" loading="lazy">
+          </div>
+          <div class="story-content reveal">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>從一顆初心，<br>到一座農場。</h2>
+            <p class="lead">從軍旅、金融業，到養蜂人生。</p>
+            <p>綠碧農場的故事，始於一份對祖傳土地的珍惜，以及想要創造不同生活價值的初心。沒有農業背景，就從學習開始；沒有經驗，就從實作中累積。</p>
+            <p>從蜜蜂習性、蜂群管理到蜂產品生產，每一次摸索與挫折，都讓我們更懂得尊重自然。</p>
+            <blockquote>好的蜂蜜，始於好的環境；好的農產品，來自對土地的尊重。</blockquote>
+            <button class="btn outline" id="read-story">閱讀完整品牌故事</button>
+          </div>
+        </div>
+        <div class="values reveal">
+          <article><span class="value-icon" aria-hidden="true">✳</span><h3>友善土地</h3><p>不使用農藥及除草劑</p></article>
+          <article><span class="value-icon" aria-hidden="true">⬡</span><h3>生態共生</h3><p>以蜜蜂為生命夥伴</p></article>
+          <article><span class="value-icon" aria-hidden="true">◉</span><h3>純淨天然</h3><p>拒絕人工摻偽</p></article>
+          <article><span class="value-icon" aria-hidden="true">◈</span><h3>真實安心</h3><p>自有蜂場、自產自銷</p></article>
+        </div>
+      </section>
+
+      <section id="products" class="products-section">
+        <div class="section product-section-inner">
+          <div class="section-title reveal">
+            <p class="eyebrow">OUR PRODUCTS</p>
+            <h2>好蜜，來自好環境。</h2>
+            <p>從日常沖泡到分享自然的心意，選擇屬於你的自然好物。</p>
+          </div>
+          <div class="filters" id="filters" aria-label="商品分類"></div>
+          <p class="product-count" id="product-count" aria-live="polite"></p>
+          <div class="product-grid" id="product-list"></div>
+          <noscript>請啟用 JavaScript 以查看商品、選擇規格及使用購物車。</noscript>
+        </div>
+      </section>
+
+      <section class="farm-feature" id="farm">
+        <div class="farm-cover reveal">
+          <img src="assets/farm-hives.jpg" alt="綠碧農場的林間蜂場及養蜂工作" loading="lazy">
+          <div class="farm-cover-copy">
+            <p class="eyebrow">OUR FARM</p>
+            <h2>讓土地呼吸，<br>讓生命共生。</h2>
+            <p>在約 1.7 甲的林地裡，盡可能保留原有自然環境。讓蜜蜂在林間活動、各種植栽與動物共同構成豐富的農場景觀。</p>
+            <a href="#farm-records" class="btn light">探索蜂場紀錄</a>
+          </div>
+        </div>
+        <div class="section farm-records" id="farm-records">
+          <div class="section-title reveal"><p class="eyebrow">FIELD NOTES</p><h2>蜂場的日常</h2><p>用真實照片，記錄每一滴蜜背後的工作與生命。</p></div>
+          <div class="farm-grid">
+            <article class="record reveal"><img src="assets/bee-colony.jpg" alt="蜜蜂聚集在蜂箱入口與板面" loading="lazy"><h3>蜂群觀察</h3><p>了解蜜蜂的習性與活動，持續精進蜂群管理。</p></article>
+            <article class="record reveal"><img src="assets/farm-hives.jpg" alt="養蜂人員在林地管理蜂箱" loading="lazy"><h3>林間養蜂</h3><p>以友善方式管理土地，盡可能降低對生態的干擾。</p></article>
+            <article class="record reveal"><img src="assets/honey-harvest.jpg" alt="工作人員過濾採收的蜂蜜" loading="lazy"><h3>採蜜紀實</h3><p>認識蜂蜜從蜂巢到產品的真實生產過程。</p></article>
+            <article class="record reveal"><img src="assets/beekeeper.jpg" alt="養蜂人打開蜂箱觀察蜂群" loading="lazy"><h3>蜂箱管理</h3><p>透過日常觀察、照護與學習，累積養蜂經驗。</p></article>
+            <article class="record reveal"><img src="assets/farm-team.jpg" alt="農場團隊在林間蜂箱旁合影" loading="lazy"><h3>農場夥伴</h3><p>農業路上的收穫，來自家人、朋友與農業夥伴的支持。</p></article>
+            <article class="record reveal"><img src="assets/farm-market.jpg" alt="農場代表於農民市集與活動吉祥物合影" loading="lazy"><h3>在地交流</h3><p>透過農業交流與地方活動，分享農業的美好。</p></article>
+          </div>
+          <p class="muted-note">更多採蜜日誌與農場影片，待素材補充後更新。</p>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services">
+        <div class="services-panel reveal">
+          <div><p class="eyebrow">TOGETHER WITH BEES</p><h2>不只產蜜，<br>更延續美好。</h2><p>讓蜜蜂安心採蜜、讓農作物孕育果實，也希望讓更多人認識自然、體驗農村與學習環境教育。</p><a class="btn light" href="#contact">合作洽詢</a></div>
+          <div class="service-list">
+            <article><h3>蜂產品與蜂蠟</h3><p>天然蜂蜜與蜂花粉。蜂蠟商品規格與售價待確認。</p></article>
+            <article><h3>瓜果農作授粉</h3><p>提供瓜果農作授粉服務，歡迎農友洽詢合作。</p></article>
+            <article><h3>食農教育與體驗</h3><p>未來規劃食農教育、生態導覽及農場體驗，課程與預約資訊待公布。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="faq-section">
+        <div class="section">
+          <div class="section-title reveal"><p class="eyebrow">HONEY &amp; BEES</p><h2>關於蜂蜜，你想知道的。</h2><p>認識蜂蜜的風味、保存，以及綠碧農場的蜂事。</p></div>
+          <div class="faq-list reveal">
+            <details><summary>龍眼蜜、荔枝蜜與百花蜜有什麼不同？</summary><p>龍眼蜜以龍眼花為主要蜜源，甜味飽滿、香氣濃郁；荔枝蜜花果香清雅、口感清爽；百花蜜融合多種花源，酸甜與香氣隨蜜源和季節變化。</p></details>
+            <details><summary>蜂蜜可以怎麼搭配食用？</summary><p>龍眼蜜適合單獨沖泡蜂蜜水或搭配茶類。荔枝蜜、百花蜜適合與帶酸香的果汁、紅茶、綠茶或花茶搭配。三種蜂蜜也都適合麵包、吐司及甜點。</p></details>
+            <details><summary>蜂蜜需要冷藏嗎？</summary><p>依農場提供的保存資料，蜂蜜常溫保存即可，請密封置於室內陰涼乾燥處，避免日曬，開封後盡速食用。</p></details>
+            <details><summary>食用蜂蜜要注意什麼？</summary><p>一歲以下嬰幼兒請勿食用蜂蜜。糖尿病患者攝取蜂蜜的份量請與醫師討論。</p></details>
+            <details><summary>如何選擇商品規格與購買？</summary><p>在蜂產品專區選擇商品、規格及數量，即可加入購物車。網站目前為原型，尚未串接付款、出貨及正式訂購服務。</p></details>
+            <details><summary>可以參加食農教育或農場體驗嗎？</summary><p>綠碧農場希望逐步發展食農教育、生態導覽及農場體驗。目前活動時間及預約方式尚待公布。</p></details>
+            <details><summary>可以洽談蜜蜂授粉或異業合作嗎？</summary><p>農場提供瓜果農作授粉服務，也期待與在地農民及理念相近的夥伴合作。合作聯繫資訊待農場補充。</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-card reveal">
+          <img src="assets/honeycomb.jpg" alt="蜜蜂與金黃色蜂巢" loading="lazy">
+          <div class="contact-copy">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>一起守護，<br>自然的美好。</h2>
+            <p>蜂產品訂購・授粉服務・在地合作</p>
+            <div class="contact-options"><button id="inquiry-button" class="btn light">整理訂購／合作需求</button></div>
+            <p class="contact-note">聯絡電話、地址、Facebook 及 LINE：待農場提供正式資訊。</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section id="detail-view" class="section detail-view" hidden aria-label="商品詳情"></section>
+  </main>
+  <footer>
+    <div class="footer-content"><a href="#home"><img src="assets/logo.png" alt="綠碧農場 Green and Bee"></a><div><h3>讓綠意延續，讓生命共生。</h3><p>以自然為本，以蜜蜂為伴。</p></div><div class="footer-links"><a href="#story">品牌故事</a><a href="#products">蜂產品</a><a href="#farm">蜂場紀錄</a><a href="#contact">聯絡合作</a></div></div>
+    <div class="footer-bottom"><small>© Green and Bee 綠碧農場</small><small>網站原型・未串接付款與物流</small></div>
+  </footer>
+
+  <dialog id="cart-dialog" class="drawer" aria-labelledby="cart-title">
+    <div class="dialog-heading"><h2 id="cart-title">我的購物車</h2><button class="close-button" id="close-cart" aria-label="關閉購物車">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-total"><span>商品小計</span><strong id="cart-total">NT$0</strong></div>
+    <p class="notice">網站原型尚未串接付款及物流；可複製購物清單供後續洽詢。</p>
+    <p class="dialog-status" role="status" hidden></p><button class="btn" id="copy-cart">複製購物清單</button><button class="btn outline" id="continue-shopping">繼續購物</button>
+  </dialog>
+  <dialog id="story-dialog" class="reading-dialog" aria-labelledby="story-dialog-title">
+    <div class="dialog-heading"><h2 id="story-dialog-title">品牌故事</h2><button class="close-button" data-close="story-dialog" aria-label="關閉品牌故事">×</button></div>
+    <div id="full-story" class="story-text"></div>
+  </dialog>
+  <dialog id="inquiry-dialog" class="reading-dialog inquiry" aria-labelledby="inquiry-title">
+    <div class="dialog-heading"><h2 id="inquiry-title">訂購與合作洽詢</h2><button class="close-button" data-close="inquiry-dialog" aria-label="關閉洽詢">×</button></div>
+    <p>此表單可協助整理需求並複製文字，尚未串接寄送服務。</p>
+    <form id="inquiry-form">
+      <label>洽詢類型<select id="inquiry-type"><option>蜂產品訂購</option><option>瓜果農作授粉</option><option>食農教育／農場體驗</option><option>異業合作</option><option>其他問題</option></select></label>
+      <label>需求內容<textarea id="inquiry-message" rows="5" placeholder="例如商品品項與數量、合作地點及需求…"></textarea></label>
+      <p class="dialog-status" role="status" hidden></p><button class="btn" type="submit">複製洽詢內容</button>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
